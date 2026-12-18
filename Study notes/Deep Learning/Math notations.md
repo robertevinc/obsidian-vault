@@ -10,3 +10,10 @@
 
 ![[Pasted image 20261218203341.png|492]]![[Pasted image 20261218203155.png]]
 
+#### Matrix transpose
+
+![[Pasted image 20261218204313.png]]
+
+Rows become columns.
+Vectors become rows from 1D column.
+Scalar has its own transpose (a =$a^T$ )

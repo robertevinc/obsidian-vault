@@ -1,19 +1,30 @@
-#### Sets and intervals
+### Sets and intervals
 
 ![[Screenshot 2026-12-17 at 21.21.45.png]]
 
-#### Terminology
+### Terminology
 
 ![[Pasted image 20261218185013.png]]
 
-#### Indexing and slicing
+### Indexing and slicing
 
 ![[Pasted image 20261218203341.png|492]]![[Pasted image 20261218203155.png]]
 
-#### Matrix transpose
+### Matrix transpose
 
 ![[Pasted image 20261218204313.png]]
 
 Rows become columns.
 Vectors become rows from 1D column.
 Scalar has its own transpose (a =$a^T$ )
+
+### Datasets
+
+![[Pasted image 20261218204641.png]]
+
+### Matrix operations
+
+- Matrix addition
+	- Matrices must be same shape
+- Matrix multiplication
+	- 

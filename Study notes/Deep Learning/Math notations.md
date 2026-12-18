@@ -6,3 +6,7 @@
 
 ![[Pasted image 20261218185013.png]]
 
+#### Indexing and slicing
+
+![[Pasted image 20261218203341.png|492]]![[Pasted image 20261218203155.png]]
+

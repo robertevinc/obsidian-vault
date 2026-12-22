@@ -27,4 +27,4 @@ Scalar has its own transpose (a =$a^T$ )
 - Matrix addition
 	- Matrices must be same shape
 - Matrix multiplication
-	- 
+	- columns must be same as other matrix rows

@@ -30,7 +30,8 @@ Scalar has its own transpose (a =$a^T$ )
 	- columns must be same as other matrix rows
 	- Ax (matrix * vector) gives a vector
 - Matrix dot product
-	- $X^Ty$ row and column vector product
+	- Row and column vector product
 	- They must be the same shape
-	- Result scalar
-	- 
+	- Result in a scalar
+	- C(i,j) = A(i, :) * B(:, j)
+- 

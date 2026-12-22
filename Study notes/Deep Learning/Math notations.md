@@ -37,3 +37,9 @@ Scalar has its own transpose (a =$a^T$ )
 
 ![[Screenshot 2026-12-22 at 14.00.10.png]]
 
+### Element-wise operations
+
+- Unary function f is applied on each component which preserves shape
+	- Inherent parallelism
+- Some functions are applied to tensor as a whole
+	- These do not have inherent parallelism

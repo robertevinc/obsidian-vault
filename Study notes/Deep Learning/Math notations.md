@@ -33,3 +33,4 @@ Scalar has its own transpose (a =$a^T$ )
 	- $X^Ty$ row and column vector product
 	- They must be the same shape
 	- Result scalar
+	- 

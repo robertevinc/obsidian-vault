@@ -34,4 +34,6 @@ Scalar has its own transpose (a =$a^T$ )
 	- They must be the same shape
 	- Result in a scalar
 	- C(i,j) = A(i, :) * B(:, j)
-- 
+
+![[Screenshot 2026-12-22 at 14.00.10.png]]
+

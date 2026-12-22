@@ -29,4 +29,7 @@ Scalar has its own transpose (a =$a^T$ )
 - Matrix multiplication
 	- columns must be same as other matrix rows
 	- Ax (matrix * vector) gives a vector
-	- 
+- Matrix dot product
+	- $X^Ty$ row and column vector product
+	- They must be the same shape
+	- Result scalar
